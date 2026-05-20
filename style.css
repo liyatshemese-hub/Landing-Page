@@ -1,125 +1,172 @@
+/* =======================
+   GLOBAL STYLES
+======================= */
+
 body {
-    font: Roboto;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 1564.030;
-
-
+    width: 100%;
 }
 
-.sty {
-    background:  #1F2937;
-    height: 190px;
-    width: 320px;
-    margin: 10px;
-    text-align: center;
-}
+/* =======================
+   HEADER
+======================= */
 
 .header {
-    background: blue;
     display: flex;
     flex-direction: column;
     padding: 20px 50px;
     background: #1F2937;
-    gap: 5px;
+    gap: 20px;
+    width: 100%;
 }
 
 .first-row {
     display: flex;
     justify-content: space-between;
-}
-
-.second-row {
-    display: flex;
-    justify-content: center;
     align-items: center;
 }
 
 .right {
     display: flex;
-    gap: 9px;
+    gap: 15px;
+    color: #E5E7EB;
 }
 
-.container {
+.second-row {
     display: flex;
-    gap: 10px;
-    padding: 40px;
-    width: 800px;
-    height: 200px;
+    justify-content: space-between;
     align-items: center;
-
+    padding-top: 40px;
 }
+
+.second-row h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.second-row p {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.second-row .sec {
+    max-width: 500px;
+}
+
+/* Sign up button in hero */
+.second-row .sec div {
+    background: #3882F6;
+    width: fit-content;
+    border-radius: 12px;
+    padding: 8px 16px;
+    color: white;
+    margin-top: 10px;
+}
+
+/* Placeholder image box */
 .sty {
+    height: 190px;
+    width: 320px;
+    margin: 10px;
     display: flex;
-    align-items: center;      /* Centers items vertically */
-    justify-content: center; 
-    background-color: #E5E7EB /* Centers items horizontally */
+    align-items: center;
+    justify-content: center;
+    background-color: #E5E7EB;
+    text-align: center;
 }
 
-
-div .box {
-    flex: 1;
-    height: 120px;
-    border: 2px solid blue;
-    flex-wrap: wrap;
-    border-radius: 15px;
-
-}
+/* =======================
+   MAIN SECTION
+======================= */
 
 .main {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 40px 0;
 }
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #3882F6;
+    border-radius: 15px;
+}
+
+.container div p {
+    max-width: 150px;
+    text-align: center;
+}
+
+/* =======================
+   QUOTE SECTION
+======================= */
 
 .sec-mid {
     background-color: #E5E7EB;
-    font: 36px;
+    font-size: 24px;
+    font-style: italic;
     color: #1F2937;
     font-weight: 300;
-    height: 200px;
-    align-content: center;
-    padding: 65px;
-    flex: 1 auto;
+    padding: 80px;
+    width: 100%;
+    text-align: center;
 }
 
 .text {
     display: flex;
     justify-content: flex-end;
-    margin-right: 20px;
-    filter: contrast(600);
-
+    margin-top: 20px;
+    font-weight: bold;
 }
+
+/* =======================
+   CALL TO ACTION
+======================= */
 
 .blue {
     background-color: #3882F6;
     display: flex;
-    padding: 45px;
-    gap: 12px;
+    padding: 40px;
+    gap: 20px;
     justify-content: space-between;
     border-radius: 19px;
     margin: 80px;
     width: 900px;
     color: #ffffff;
+    align-items: center;
 }
 
 .btn {
     background-color: #3882F6;
-    padding: 9px 20px;
+    padding: 10px 20px;
     border-radius: 9px;
     border: 2px solid #ffffff;
-    /* Correct order and reasonable thickness */
     color: #ffffff;
-    font-weight: lighter;
+    cursor: pointer;
 }
+
+/* =======================
+   FOOTER
+======================= */
 
 .footer {
     background-color: #1F2937;
-    display: inline-flex;
-    flex: 1;
-    width:1200px;
+    width: 100%;
     padding: 40px;
-    justify-content: center;
+    text-align: center;
     color: #ffffff;
 }
